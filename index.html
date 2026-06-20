@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ms">
+  <head>
+    <script>
+      (function () {
+        var GTM_ID = 'G-6Z20KGF3JC';
+        var loaded = false;
+
+        function loadAnalytics() {
+          if (loaded) return;
+          loaded = true;
+
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = window.gtag || function () {
+            window.dataLayer.push(arguments);
+          };
+
+          var script = document.createElement('script');
+          script.async = true;
+          script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GTM_ID;
+          document.head.appendChild(script);
+
+          window.gtag('js', new Date());
+          window.gtag('config', GTM_ID);
+        }
+
+        function scheduleAnalyticsLoad() {
+          if ('requestIdleCallback' in window) {
+            window.requestIdleCallback(loadAnalytics, { timeout: 3000 });
+          } else {
+            window.setTimeout(loadAnalytics, 2500);
+          }
+        }
+
+        if (document.readyState === 'complete') {
+          scheduleAnalyticsLoad();
+        } else {
+          window.addEventListener('load', scheduleAnalyticsLoad, { once: true });
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/logo.webp" />
+    <link rel="apple-touch-icon" href="/logo.webp" />
+
+    <!-- Mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Klinik Oasis Eco Grandeur (24 Jam) | Klinik 24 Jam Puncak Alam | Family Clinic & Health Screening</title>
+    <meta name="description" content="Klinik Oasis Eco Grandeur (24 Jam) menyediakan rawatan kesihatan keluarga 24 jam, saringan kesihatan berpatutan (Basic RM68, Executive RM290), antenatal & pregnancy care, rawatan penyakit kronik, dan klinik panel cashless di Bandar Puncak Alam." />
+    <meta name="keywords" content="Klinik 24 Jam Puncak Alam, Klinik Oasis Eco Grandeur, Klinik Oasis, Medical Check Up Puncak Alam, Health Screening Puncak Alam, Family Clinic Puncak Alam, Cashless Panel Clinic Puncak Alam, Klinik Oasis Puncak Alam, Dr. Teanmulie A/P Ramasamy" />
+    <meta name="author" content="Klinik Oasis Eco Grandeur (24 Jam)" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.shekraclinics.com" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Klinik Oasis Eco Grandeur (24 Jam)" />
+    <meta property="og:description" content="Klinik Kesihatan Primer 24 Jam, Saringan Perubatan & Klinik Panel Cashless yang dipercayai di Bandar Puncak Alam, Selangor." />
+    <meta property="og:image" content="https://www.shekraclinics.com/logo.webp" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.shekraclinics.com" />
+    <meta property="og:locale" content="ms_MY" />
+
+    <!-- JSON-LD Structured Data (LOCAL SEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Klinik Oasis Eco Grandeur (24 Jam)",
+      "description": "Klinik Kesihatan Primer 24 Jam, Klinik Panel Cashless, dan Pusat Saringan Kesihatan Keluarga di Bandar Puncak Alam, Selangor.",
+      "url": "https://www.shekraclinics.com",
+      "telephone": "+603-58710992",
+      "email": "ecograndeurklinikoasis@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No. 42-G & 42A-G, Jalan Eco Grandeur 1/9A, Eco Grandeur",
+        "addressLocality": "Bandar Puncak Alam",
+        "postalCode": "42300",
+        "addressRegion": "Selangor",
+        "addressCountry": "MY"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "3.2185",
+        "longitude": "101.4429"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Dr. Teanmulie A/P Ramasamy"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "sameAs": [
+        "https://www.google.com/maps/search/?api=1&query=Klinik+Oasis+Eco+Grandeur+Puncak+Alam"
+      ]
+    }
+    </script>
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#0F4C81" />
+
+    <!-- Hero preload -->
+    <link rel="preload" as="image" href="/whatsapp.png" fetchpriority="high" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://plus.unsplash.com" />
+    <link rel="preconnect" href="https://api.dicebear.com" />
+
+    <!-- Fonts -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/Inter-Variable.woff2" crossorigin="anonymous" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <!-- Elfsight Google Reviews Script -->
+    <script src="https://elfsightcdn.com/platform.js" async></script>
+  </body>
+</html>
