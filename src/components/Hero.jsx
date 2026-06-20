@@ -94,7 +94,7 @@ export default function Hero() {
         {/* Scene 3: Main CTA Page */}
         <motion.div 
           style={{ opacity: mainContentOpacity, y: mainContentY, scale: mainContentScale }}
-          className="relative z-10 max-w-5xl mx-auto px-6 text-center translate-y-32 md:translate-y-56"
+          className="relative z-10 max-w-5xl mx-auto px-6 text-center translate-y-2 md:translate-y-4"
         >
           {/* Custom Medical Shield Vector Emblem */}
           <div className="flex justify-center mb-8 md:mb-12">
